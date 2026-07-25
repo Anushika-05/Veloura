@@ -1,0 +1,6 @@
+{
+  "name": "Premium E-Commerce Shopping",
+  "description": "A luxury, premium e-commerce shopping platform inspired by Myntra, Apple, Zara, and Nike.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
